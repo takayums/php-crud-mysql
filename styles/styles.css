@@ -1,0 +1,257 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #e5e7eb;
+}
+
+.flex_col {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.flex_row {
+  display: flex;
+  width: 100%;
+  gap: 8px;
+}
+
+select,
+::picker(select) {
+  appearance: base-select;
+}
+
+::picker(select) {
+  border: none;
+  border-radius: 10px;
+}
+
+option:first-of-type {
+  border-radius: 10px 10px 0 0;
+}
+
+option:last-of-type {
+  border-radius: 0 0 10px 10px;
+}
+
+selectedcontent .icon {
+  display: none;
+}
+
+option:not(option:last-of-type) {
+  border-bottom: none;
+}
+
+option::checkmark {
+  order: 1;
+  margin-left: auto;
+  content: "✔️";
+}
+
+input[type="date"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: #333;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 450px;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 20px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+input,
+textarea,
+select {
+  display: flex;
+  width: 100%;
+  font-size: 1rem;
+  padding: 12px;
+  border-radius: 10px;
+  outline: none;
+  border: 1px solid rgba(105, 105, 105, 0.397);
+}
+
+option {
+  display: flex;
+  gap: 20px;
+  border: 2px solid #dddddd;
+  background: #eeeeee;
+  padding: 10px;
+}
+
+.title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -1;
+  color: royalblue;
+  margin-bottom: 24px;
+}
+
+.btn {
+  border: none;
+  outline: none;
+  padding: 12px;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 16px;
+  transform: 0.3s ease;
+}
+
+.btn__submit {
+  background-color: royalblue;
+}
+
+.btn__submit:hover {
+  background-color: rgba(56, 90, 194, 0.5);
+}
+
+.btn__update {
+  background-color: green;
+}
+
+.btn__update:hover {
+  background-color: rgb(4, 92, 4);
+}
+
+.btn__detail {
+  background-color: royalblue;
+}
+
+.btn__detail:hover {
+  background-color: rgb(30, 58, 145);
+}
+
+.btn__delete {
+  background-color: red;
+}
+
+.btn__delete:hover {
+  background-color: rgb(158, 1, 1);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Header */
+.home__title {
+  margin-bottom: 24px;
+}
+
+.home__form {
+  width: 350px;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+/* Header End */
+
+/* Card */
+.card {
+  display: flex;
+  gap: 16px;
+  max-width: 450px;
+  width: 100%;
+  padding: 20px;
+  border-radius: 10px;
+  outline: nonte;
+  border: 1px solid rgba(105, 105, 105, 0.397);
+  background-color: #fff;
+}
+
+.card__profile {
+  flex: 1 0;
+  width: 60px;
+  height: 60px;
+  border-radius: 100%;
+  border: 1px solid royalblue;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.card__profile img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+}
+
+.card__content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: gray;
+}
+
+.card__title {
+  font-size: 20px;
+  font-weight: 600;
+  color: royalblue;
+}
+
+.card__gender {
+  font-size: 14px;
+  color: #aeaeae;
+  margin-bottom: 8px;
+}
+
+.card__birth {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.card__birth p {
+  display: flex;
+  gap: 4px;
+}
+
+.card__action {
+  display: flex;
+  gap: 6px;
+}
+/* Card End */
